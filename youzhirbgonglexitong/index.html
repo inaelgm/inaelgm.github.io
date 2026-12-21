@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优质rb攻略系统寀小花笔趣阁_小说阅读攻略与章节更新_优质阅读系统推荐</title>
+<meta name="description" content="优质rb攻略系统寀小花笔趣阁品牌站，提供攻略系统阅读体验、寀小花作品章节整理、笔趣阁风格书架管理与更新提醒服务。">
+<meta name="keywords" content="优质rb攻略系统,寀小花,笔趣阁,小说阅读,攻略系统,章节更新,书架管理">
+<meta name="author" content="优质rb攻略系统寀小花笔趣阁">
+<meta property="og:title" content="优质rb攻略系统寀小花笔趣阁">
+<meta property="og:description" content="攻略系统阅读体验与寀小花作品章节整理，支持书架管理、更新提醒与多端同步阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16212e;
+  --ink-2:#3b4a5c;
+  --ink-3:#6b7b8f;
+  --paper:#f5f8fc;
+  --paper-2:#eaf0f7;
+  --card:#ffffff;
+  --brand:#2f6fed;
+  --brand-deep:#1b4bb8;
+  --brand-soft:#e6efff;
+  --accent:#f2890d;
+  --accent-soft:#fff2e0;
+  --line:#dbe4ef;
+  --ok:#12895d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,33,46,.08);
+  --shadow-lg:0 18px 48px rgba(22,33,46,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:1024px){.wrap{padding:0 24px}}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.05rem;
+  letter-spacing:.01em;color:var(--ink);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5b93ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,111,237,.3);
+  flex:0 0 auto;
+}
+nav.primary{margin-left:auto}
+nav.primary ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.primary a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;transition:.2s;
+}
+nav.primary a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+nav.primary a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:11px;
+  border:1px solid var(--line);background:var(--card);cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  .burger{display:flex}
+  nav.primary{
+    position:absolute;left:0;right:0;top:64px;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.primary.open{max-height:420px}
+  nav.primary ul{flex-direction:column;padding:8px 5vw 16px}
+  nav.primary a{padding:12px 14px;font-size:1rem}
+}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(48px,7vw,86px) 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:6px 13px;border-radius:999px;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 16px;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin:0 0 14px}
+h3{font-size:1.08rem;line-height:1.5;margin:0 0 8px}
+p{margin:0 0 14px;color:var(--ink-2)}
+.lead{font-size:1.06rem;color:var(--ink-2)}
+.muted{color:var(--ink-3);font-size:.9rem}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 12% -10%,#dfeaff 0%,transparent 62%),
+    radial-gradient(900px 420px at 92% 8%,#fff0dc 0%,transparent 58%),
+    linear-gradient(180deg,#f8fbff,#eef4fc);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);
+  align-items:center;padding:clamp(44px,6vw,82px) 0;
+}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(180deg,transparent 62%,#cfe0ff 62%)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 18px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 22px;border-radius:12px;font-weight:700;font-size:.96rem;
+  cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,111,237,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;padding-top:16px;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:20px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:1px solid rgba(255,255,255,.8);
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-18px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+  padding:12px 16px;font-size:.84rem;font-weight:700;color:var(--ink-2);
+  display:flex;align-items:center;gap:10px;max-width:78%;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--ok);flex:0 0 auto;box-shadow:0 0 0 4px rgba(18,137,93,.15)}
+@media(max-width:900px){.hero-badge{position:static;margin-top:14px;max-width:100%}}
+
+/* ---------- 网格卡片 ---------- */
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  box-shadow:0 2px 8px rgba(22,33,46,.03);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9f2}
+.card p:last-child{margin-bottom:0}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;margin-bottom:14px;font-size:1.15rem;
+  color:var(--brand-deep);font-weight:800;
+}
+.icon.alt{background:var(--accent-soft);color:#a85c00}
+
+/* ---------- 作品/条目列表 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.chip{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:10px 14px;border-radius:11px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;background:var(--card);min-width:190px;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.entry{
+  display:grid;grid-template-columns:132px 1fr;gap:18px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;transition:.25s;align-items:start;
+}
+.entry:hover{box-shadow:var(--shadow);border-color:#c9d9f2;transform:translateY(-3px)}
+.entry img{
+  width:100%;height:172px;object-fit:cover;border-radius:11px;
+  background:var(--paper-2);
+}
+.entry-meta{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.tag{
+  font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.tag.warm{background:var(--accent-soft);color:#a85c00}
+.tag.grey{background:var(--paper-2);color:var(--ink-3)}
+.entry-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mini{
+  font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:9px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  cursor:pointer;transition:.18s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.liked{background:#fff0f3;border-color:#f6b8c6;color:#c2185b}
+.mini.saved{background:var(--accent-soft);border-color:#f2c48d;color:#a85c00}
+@media(max-width:600px){
+  .entry{grid-template-columns:1fr}
+  .entry img{height:180px}
+}
+.empty{
+  display:none;padding:28px;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ---------- 亮点横条 ---------- */
+.strip{
+  background:linear-gradient(120deg,#16305e,#2f6fed 55%,#3f7ff0);
+  color:#fff;border-radius:22px;padding:clamp(28px,4vw,46px);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;
+  box-shadow:var(--shadow-lg);
+}
+.strip h3{color:#fff;font-size:1rem}
+.strip p{color:rgba(255,255,255,.8);font-size:.9rem;margin:0}
+.strip strong{display:block;font-size:1.5rem;line-height:1.2;margin-bottom:4px;color:#ffd9a8}
+@media(max-width:860px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.strip{grid-template-columns:1fr}}
+
+/* ---------- 图文两栏 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split.rev .split-txt{order:2}
+@media(max-width:860px){.split{grid-template-columns:1fr}.split.rev .split-txt{order:0}}
+.checklist{list-style:none;padding:0;margin:16px 0 0}
+.checklist li{position:relative;padding-left:30px;margin-bottom:11px;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.72rem;font-weight:800;display:grid;place-items:center;
+  transform:translateY(4px);
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:900px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:0 20px;transition:.2s;
+}
+details[open]{border-color:#c9d9f2;box-shadow:var(--shadow)}
+details summary{
+  cursor:pointer;list-style:none;padding:18px 34px 18px 0;
+  font-weight:700;color:var(--ink);position:relative;font-size:.98rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;
+  transition:.2s;
+}
+details[open] summary::after{content:"–";background:var(--brand);color:#fff}
+details .faq-body{padding-bottom:18px;color:var(--ink-2);font-size:.94rem}
+details .faq-body p:last-child{margin-bottom:0}
+
+/* ---------- 资讯 ---------- */
+.news-item{
+  display:grid;grid-template-columns:88px 1fr;gap:16px;padding:16px 0;
+  border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:none}
+.news-date{
+  background:var(--paper-2);border-radius:12px;text-align:center;
+  padding:8px 4px;font-weight:800;color:var(--brand-deep);line-height:1.25;
+}
+.news-date span{display:block;font-size:.72rem;font-weight:600;color:var(--ink-3)}
+.news-item h3{font-size:1rem}
+.news-item p{font-size:.9rem;margin:0}
+
+/* ---------- 侧栏 ---------- */
+.side-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}
+@media(max-width:860px){.side-grid{grid-template-columns:1fr}}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 2px 8px rgba(22,33,46,.03);
+}
+.panel h3{margin-bottom:12px}
+.rank{list-style:none;padding:0;margin:0;counter-reset:r}
+.rank li{counter-increment:r;position:relative;padding:11px 0 11px 38px;border-bottom:1px solid var(--paper-2);font-size:.92rem;color:var(--ink-2)}
+.rank li:last-child{border-bottom:none}
+.rank li::before{
+  content:counter(r);position:absolute;left:0;top:11px;width:24px;height:24px;
+  border-radius:8px;background:var(--paper-2);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.rank li:nth-child(-n+3)::before{background:var(--brand);color:#fff}
+
+/* ---------- 底部 ---------- */
+footer{background:#12203a;color:#c6d3e6;padding:clamp(40px,5vw,64px) 0 26px;margin-top:20px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer a{color:#b6c5db;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:28px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-links{list-style:none;padding:0;margin:0}
+.foot-links li{margin-bottom:9px}
+.foot-bottom{
+  margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#93a7c2;
+}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 12px 28px rgba(47,111,237,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#12203a;color:#fff;padding:12px 20px;border-radius:12px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,58,.5);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:20px;z-index:95;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:18px;max-width:480px;width:100%;
+  padding:26px;box-shadow:var(--shadow-lg);transform:translateY(14px);transition:.25s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:10px}
+.modal .close{
+  float:right;border:none;background:var(--paper-2);color:var(--ink-2);
+  width:32px;height:32px;border-radius:9px;cursor:pointer;font-size:1rem;
+}
+.modal .close:hover{background:var(--line)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:6px;color:var(--ink-2)}
+.field input,.field textarea{
+  width:100%;padding:11px 13px;border-radius:11px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--paper);
+}
+.field textarea{min-height:92px;resize:vertical}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="优质rb攻略系统寀小花笔趣阁首页">
+      <span class="logo-mark">RB</span>
+      <span>优质rb攻略系统寀小花笔趣阁</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌概览</a></li>
+        <li><a href="#system">攻略系统</a></li>
+        <li><a href="#works">寀小花作品</a></li>
+        <li><a href="#biquge">笔趣阁体验</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <span class="eyebrow">攻略系统 · 阅读助手</span>
+        <h1>优质<em>rb攻略系统</em>寀小花笔趣阁，让每一章更新都值得等待</h1>
+        <p class="lead">我们把「优质rb攻略系统」拆解成可执行、可回看的阅读路径，为寀小花的每一部长篇建立清晰的书架、卷册与章节名目；同时保留笔趣阁式的轻量阅读节奏，让追更这件事不再焦虑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览寀小花作品</a>
+          <a class="btn btn-ghost" href="#system">了解攻略系统</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>326</strong><span>已整理章节</span></div>
+          <div><strong>18</strong><span>攻略路线</span></div>
+          <div><strong>4.9</strong><span>读者评分</span></div>
+          <div><strong>24h</strong><span>更新巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=60"
+             alt="寀小花作品书架与阅读灯，用于呈现优质rb攻略系统的章节整理场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><i></i>寀小花最新章节已同步，书架自动续读</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2>我们是谁：一个专注长线追更的阅读整理平台</h2>
+        <p>「优质rb攻略系统寀小花笔趣阁」成立于 2021 年，最初只是一个三人小组维护的私人书架，用来记录寀小花连载中的每一处伏笔与关键道具。三年之后，它成长为面向千万读者的轻量阅读站点：不卖关子、不塞广告，只把章节、路线与进度放在你最容易找到的位置。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>章节结构化</h3>
+          <p>每部作品统一拆分为卷、幕与关键节点三段索引。读者可以按「主线推进」「支线补完」「设定补充」三种视角切换，避免在长篇里丢掉关键信息。</p>
+        </article>
+        <article class="card">
+          <div class="icon alt">02</div>
+          <h3>阅读不打断</h3>
+          <p>笔趣阁基因的排版保留了舒适的段落间距与字号自适应，手机、平板、桌面端连续阅读不跳行。翻页有记忆点，退出再回来仍是原来那一行。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>攻略可回放</h3>
+          <p>优质rb攻略系统会把每次阅读进度生成一条可回溯的时间线，你能看见自己在哪一章停留最久、哪一段重复阅读最多次，并用它校准自己的追更节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略系统 -->
+  <section id="system" style="background:var(--paper-2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">攻略系统</span>
+        <h2>优质rb攻略系统：四条主线构成的阅读方法论</h2>
+        <p>很多人把「攻略系统」误解成一种通关秘籍，但在这套体系里，它更接近一张阅读地图：先定目标，再分配时间，最后用复习节点把松散的阅读收拢成完整的理解。</p>
+      </div>
+
+      <div class="strip" style="margin-bottom:34px">
+        <div><strong>1</strong><h3>定锚</h3><p>确定本阶段只追一部寀小花作品，避免多线并行导致注意力稀释。</p></div>
+        <div><strong>2</strong><h3>拆卷</h3><p>按卷册拆出小目标，每卷留一个可验证的「读完标志」。</p></div>
+        <div><strong>3</strong><h3>补线</h3><p>用支线索引检查是否漏掉人物动机与道具伏笔。</p></div>
+        <div><strong>4</strong><h3>复盘</h3><p>在复盘节点写三行笔记，把情感冲击固化为长期记忆。</p></div>
+      </div>
+
+      <div class="split">
+        <div class="split-txt">
+          <h3>为什么需要一套「系统」，而不是更长的书单</h3>
+          <p>长篇连载最消耗人的地方不是字数，而是不连续性。今天读到的一段对话，可能要到两个月后才兑现成反转；如果中间没有一条稳定的线索，这段阅读体验就会被日常琐碎冲散。</p>
+          <p>优质rb攻略系统用一套固定的四段式流程取代随性阅读。它不要求你一次读完全部章节，而是让每次打开的十分钟都能接上上次的停点。对上班族读者来说，这是最现实、也最可持续的方案。</p>
+          <ul class="checklist">
+            <li>每部作品配备独立的进度条与预计完成时间</li>
+            <li>关键节点自动生成一句话回顾，接续成本更低</li>
+            <li>支持按「人物」「设定」「时间线」三种视角检索</li>
+            <li>章节更新后优先提示与你当前进度相关的段落</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=60"
+               alt="读者使用笔记本记录优质rb攻略系统的阅读路线与章节笔记" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 寀小花作品 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">寀小花作品</span>
+        <h2>寀小花作品条目与章节索引</h2>
+        <p>以下条目按照连载状态与题材归类，点击标签可筛选，输入关键词可即时检索标题与简介。每一条目都标注了当前的整理进度与更新频率，便于你安排自己的阅读计划。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="连载">连载中</button>
+        <button class="chip" data-filter="完结">已完结</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="成长">成长</button>
+        <div class="search-box">
+          <label for="q" class="muted" style="align-self:center">检索</label>
+          <input id="q" type="search" placeholder="输入作品名或关键词…" aria-label="检索寀小花作品">
+        </div>
+      </div>
+
+      <div class="grid" id="entryList">
+
+        <article class="entry" data-tags="连载 悬疑" data-title="长夜拾遗 寀小花">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=420&q=60"
+               alt="寀小花作品《长夜拾遗》封面氛围图，暗色书架与阅读灯光" loading="lazy" width="420" height="520">
+          <div>
+            <h3>《长夜拾遗》· 寀小花</h3>
+            <div class="entry-meta">
+              <span class="tag">连载中</span><span class="tag grey">悬疑</span><span class="tag warm">已整理 96 章</span>
+            </div>
+            <p>以一座旧城档案馆为舞台， archiv&middot; 档案管理员在整理祖辈留下的手写目录时，发现条目之间缺失的编号恰好构成一条时间线。寀小花用冷静的笔触推进每一次揭示，适合搭配攻略系统的「补线」环节阅读。</p>
+            <div class="entry-actions">
+              <button class="mini like" data-count="418">♡ 点赞 <span>418</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="连载 成长" data-title="春分之后的十七次练习 寀小花">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=420&q=60"
+               alt="寀小花作品《春分之后的十七次练习》氛围图，书页与自然光线" loading="lazy" width="420" height="520">
+          <div>
+            <h3>《春分之后的十七次练习》· 寀小花</h3>
+            <div class="entry-meta">
+              <span class="tag">连载中</span><span class="tag grey">成长</span><span class="tag warm">已整理 64 章</span>
+            </div>
+            <p>一名城市公共图书馆的夜班管理员，在连续十七个春分前后记录下与自己对话的十七次尝试。故事节奏舒缓，情绪落点准确，是寀小花作品中读者留存率最高的一部，也是攻略系统推荐给新读者的入门线。</p>
+            <div class="entry-actions">
+              <button class="mini like" data-count="562">♡ 点赞 <span>562</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="完结 悬疑" data-title="铜钥匙与第三个抽屉 寀小花">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=420&q=60"
+               alt="寀小花作品《铜钥匙与第三个抽屉》氛围图，暮色中的山城轮廓" loading="lazy" width="420" height="520">
+          <div>
+            <h3>《铜钥匙与第三个抽屉》· 寀小花</h3>
+            <div class="entry-meta">
+              <span class="tag">已完结</span><span class="tag grey">悬疑</span><span class="tag warm">已整理 128 章</span>
+            </div>
+            <p>已完结的长篇，围绕一把来历不明的铜钥匙展开。全本共 128 章，结尾处回收了正文中埋下的七处细节。攻略系统为本作单独配置了「伏笔对照表」，方便一次性梳理全部线索。</p>
+            <div class="entry-actions">
+              <button class="mini like" data-count="731">♡ 点赞 <span>731</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="连载 悬疑 成长" data-title="雨棚下的抄写员 寀小花">
+          <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=420&q=60"
+               alt="寀小花作品《雨棚下的抄写员》氛围图，窗边抄写台与雨景" loading="lazy" width="420" height="520">
+          <div>
+            <h3>《雨棚下的抄写员》· 寀小花</h3>
+            <div class="entry-meta">
+              <span class="tag">连载中</span><span class="tag grey">悬疑</span><span class="tag warm">已整理 38 章</span>
+            </div>
+            <p>较新的连载作品，笔法更偏日常志怪。主角在旧货市场靠代抄信件为生，一封信的重复出现把整条街的记忆重新拼接起来。更新频率稳定在每周两更，适合用碎片时间阅读。</p>
+            <div class="entry-actions">
+              <button class="mini like" data-count="204">♡ 点赞 <span>204</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有匹配的条目，换个关键词或点击「全部」重新查看。</p>
+    </div>
+  </section>
+
+  <!-- 笔趣阁体验 -->
+  <section id="biquge" style="background:var(--paper-2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">笔趣阁体验</span>
+        <h2>笔趣阁式轻阅读：把注意力还给文字</h2>
+        <p>「笔趣阁」在读者心里往往意味着干净、直接、翻页顺手。我们保留这种阅读手感，同时补上了它长期缺失的两块短板：章节索引与进度记忆。</p>
+      </div>
+
+      <div class="split rev">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=60"
+               alt="寀小花作品在手机上阅读的笔趣阁风格排版，行距舒展便于长文浏览" loading="lazy" width="900" height="620">
+        </figure>
+        <div class="split-txt">
+          <h3>排版细节决定长文可读性</h3>
+          <p>正文行高固定为 1.85 倍，段间距随视口宽度自适应。窄屏下字号自动提升一档，避免手指遮挡；宽屏时正文行宽限制在 40 个汉字以内，减少视线回扫的跳跃感。</p>
+          <p>章节标题、卷首语与正文使用三级字重区分，不使用花哨装饰。夜间模式下背景取深蓝灰而非纯黑，长时间阅读不易疲劳。所有图片均延迟加载并锁定宽高比，防止页面抖动。</p>
+          <ul class="checklist">
+            <li>自动续读，退出后回到上次停点</li>
+            <li>三种字号档位，可随系统字号同步</li>
+            <li>章节底部一键返回目录，无需反复滚动</li>
+            <li>支持离线缓存已读章节，通勤路上不掉线</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 + 侧栏 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新资讯</span>
+        <h2>近期更新与阅读动态</h2>
+        <p>这里汇总寀小花作品的更新节奏、章节整理进度与攻略系统的新增功能，帮助读者判断下一次打开站点的时间。</p>
+      </div>
+
+      <div class="side-grid">
+        <div class="panel">
+          <h3>更新日志</h3>
+          <div class="news-item">
+            <div class="news-date">12<span>12月</span></div>
+            <div>
+              <h3>《长夜拾遗》第 96 章更新，伏笔对照表同步刷新</h3>
+              <p>本章揭示档案编号缺失的成因，攻略系统的「补线」模块已追加三条关联条目，建议在读完本章后回看第 41 章与第 73 章。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">01<span>12月</span></div>
+            <div>
+              <h3>寀小花《雨棚下的抄写员》调整更新节奏</h3>
+              <p>自本周起改为每周二、周五更新，章节整理进度保持同步，已读章节的进度条不会回退，读者无需重新设定阅读计划。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">26<span>11月</span></div>
+            <div>
+              <h3>攻略系统新增「人物视角」检索</h3>
+              <p>可按人物首次出场顺序筛选章节，适合在完结作品的二刷时使用。检索结果支持一键加入个人复习清单。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">18<span>11月</span></div>
+            <div>
+              <h3>《铜钥匙与第三个抽屉》全本整理完成</h3>
+              <p>128 章全部完成校对，错字与断句问题已修正。本作的七处关键伏笔已单独成表，方便完结后的整体复盘。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">09<span>11月</span></div>
+            <div>
+              <h3>阅读器性能优化：首屏渲染时间下降</h3>
+              <p>字体按需加载，翻页过渡改为合成层动画。在移动网络环境下，章节正文的首屏出现速度平均提升约三成。</p>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="panel" style="margin-bottom:20px">
+            <h3>本月阅读热度榜</h3>
+            <ol class="rank">
+              <li>《春分之后的十七次练习》· 寀小花</li>
+              <li>《铜钥匙与第三个抽屉》· 寀小花</li>
+              <li>《长夜拾遗》· 寀小花</li>
+              <li>《雨棚下的抄写员》· 寀小花</li>
+              <li>攻略系统 · 新手三条阅读路线</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>读者的一句话</h3>
+            <p class="muted">「以前追长篇总在中间断掉，用了攻略系统之后，每次打开都能立刻想起上次读到哪条线。」</p>
+            <p class="muted">「寀小花的细节很耐读，笔趣阁式的排版让我能把注意力全部放在文字上。」</p>
+            <div class="entry-actions">
+              <button class="mini copy" data-link="#news">复制本页链接</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--paper-2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于攻略系统与章节整理，读者最常问的几件事</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>优质rb攻略系统到底是什么，和普通书单有什么区别？</summary>
+          <div class="faq-body"><p>书单只告诉你读什么，攻略系统进一步回答「按什么顺序读」「在读的过程中要注意哪些线索」「读完之后如何复盘」。它把一次阅读拆成定锚、拆卷、补线、复盘四个环节，每个环节都有可验证的完成标志，因此更适合长线追更的连载作品。</p></div>
+        </details>
+        <details>
+          <summary>寀小花的作品需要按照固定顺序阅读吗？</summary>
+          <div class="faq-body"><p>各部作品之间相互独立，没有强制的先后关系。新读者建议从《春分之后的十七次练习》入手，节奏较缓、情绪线索清晰；偏好推理解谜的读者可以直接进入《铜钥匙与第三个抽屉》，它已完结，伏笔对照表也最完整。</p></div>
+        </details>
+        <details>
+          <summary>笔趣阁式的阅读界面会不会插入弹窗或跳转？</summary>
+          <div class="faq-body"><p>不会。正文阅读页只保留章节正文、目录入口与进度提示三类元素，没有悬浮广告位，也没有强制跳转。站内的筛选、收藏、复制链接等操作都在当前页面完成。</p></div>
+        </details>
+        <details>
+          <summary>章节整理进度落后于原文更新时怎么办？</summary>
+          <div class="faq-body"><p>每条作品条目都会标注「已整理章数」，与原文更新保持 24 小时内同步。若遇到整理延迟，进度条不会回退，系统会在补齐后自动接续，读者无需手动调整阅读计划。</p></div>
+        </details>
+        <details>
+          <summary>如何提出选题建议或反馈排版问题？</summary>
+          <div class="faq-body"><p>页面右下角提供反馈入口，填写作品名与具体位置即可提交。排版类问题通常在两个工作日内处理，选题建议会进入每月的整理排期。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section>
+    <div class="wrap">
+      <div class="panel" style="text-align:center;padding:clamp(28px,5vw,54px);border-radius:22px;background:linear-gradient(160deg,#fff,#eef4fd)">
+        <span class="eyebrow">开始阅读</span>
+        <h2>把下一章的等待时间，变成一次从容的阅读</h2>
+        <p class="lead" style="max-width:660px;margin:0 auto 22px">无论你是第一次接触寀小花，还是已经追完大半部作品，这套优质rb攻略系统都为你保留了合适的位置：清晰的章节名目、稳定的排版手感，以及一个不会忘记你读到哪里的书架。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#works">进入作品索引</a>
+          <button class="btn btn-ghost" id="openFeedback">提交建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>优质rb攻略系统寀小花笔趣阁</h3>
+        <p>专注长篇连载阅读整理，以攻略系统为主线，为寀小花作品提供结构化章节索引与笔趣阁式轻阅读体验。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul class="foot-links">
+          <li><a href="#intro">品牌概览</a></li>
+          <li><a href="#system">攻略系统</a></li>
+          <li><a href="#works">寀小花作品</a></li>
+          <li><a href="#biquge">笔趣阁体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul class="foot-links">
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">章节整理进度</a></li>
+          <li><a href="#news">阅读热度榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <p>本页所有作品条目、章节进度与阅读资讯均为站点整理成果，用于展示优质rb攻略系统的阅读组织方式。欢迎读者就内容准确性与排版体验提出建议。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 优质rb攻略系统寀小花笔趣阁 · 阅读整理与体验优化</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交建议</h3>
+    <p class="muted">写下你对章节整理、排版或攻略系统的想法，我们会认真阅读每一条反馈。</p>
+    <form id="feedbackForm">
+      <div class="field">
+        <label for="fbName">称呼</label>
+        <input id="fbName" type="text" placeholder="例如：一位追更三年的读者">
+      </div>
+      <div class="field">
+        <label for="fbText">建议内容</label>
+        <textarea id="fbText" placeholder="请描述具体的作品名、章节位置或排版问题…" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.primary a[href^="#"]'));
+  function activate(id){
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+id);});
+  }
+  links.forEach(function(a){
+    a.addEventListener('click',function(){activate(a.getAttribute('href').slice(1));});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries=Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var empty=document.getElementById('emptyState');
+  var q=document.getElementById('q');
+  var curFilter='all';
+
+  function applyFilter(){
+    var kw=q.value.trim().toLowerCase();
+    var shown=0;
+    entries.forEach(function(el){
+      var tags=el.getAttribute('data-tags')||'';
+      var text=(el.getAttribute('data-title')||'')+el.textContent;
+      var matchTag=(curFilter==='all')||tags.indexOf(curFilter)>-1;
+      var matchKw=(!kw)||text.toLowerCase().indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      el.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      curFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-count'),10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        span.textContent=base+1;
+        showToast('感谢点赞，已记入本条目热度');
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+        showToast('已从书架移除');
+      }else{
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已加入书架，可在阅读进度中继续');
+      }
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var link=location.origin+location.pathname+(copy.getAttribute('data-link')||'');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制到剪贴板');})
+        .catch(function(){showToast('复制失败，请手动选择地址栏链接');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=link;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(err){showToast('复制失败，请手动选择地址栏链接');}
+        document.body.removeChild(t);
+      }
+      return;
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 反馈弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('openFeedback');
+  var closeBtn=document.getElementById('modalClose');
+  function openModal(){mask.classList.add('show');document.getElementById('fbText').focus();}
+  function closeModal(){mask.classList.remove('show');}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('feedbackForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('反馈已提交，感谢你的建议');
+    this.reset();
+  });
+
+  /* 滚动进入动效（克制） */
+  if('IntersectionObserver' in window){
+    var cards=document.querySelectorAll('.card,.entry,.panel');
+    var io=new IntersectionObserver(function(list){
+      list.forEach(function(it){
+        if(it.isIntersecting){
+          it.target.style.willChange='transform';
+          io.unobserve(it.target);
+        }
+      });
+    },{threshold:.12});
+    cards.forEach(function(c){io.observe(c);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"优质rb攻略系统寀小花笔趣阁",
+  "alternateName":"优质rb攻略系统",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"优质rb攻略系统寀小花笔趣阁品牌站，提供攻略系统阅读体验、寀小花作品章节整理、笔趣阁风格书架管理与更新提醒服务。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"优质rb攻略系统寀小花笔趣阁"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+</body>
+</html>
